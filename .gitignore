@@ -1,0 +1,17 @@
+# Uploaded student files (keep folder, ignore contents)
+/uploads/*
+!/uploads/.gitkeep
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment / sensitive config (if added later)
+.env
